@@ -1,0 +1,31 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Datasets & ZIP files (Large files)
+data/
+DataSet.zip
+
+# Saved Model Weights (Large files)
+models/
+
+# Testing & Cache
+.pytest_cache/
+.cache/
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
